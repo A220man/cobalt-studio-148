@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "current_feature": "audio-device-classification",
+  "features": [
+    {
+      "id": "audio-device-classification",
+      "title": "Audio device classification (headphone vs speaker)",
+      "status": "done",
+      "acceptance": [
+        "Classify audio devices as headphone or speaker based on Core Audio properties",
+        "Handle Bluetooth devices that report as headphones but are speakers (e.g., EDIFIER R1280DBs)",
+        "Provide override mechanism for ambiguous device classifications"
+      ],
+      "implementation": [
+        "api/audio_device.py - FastAPI endpoint for device classification",
+        "shared/const.py - Device type constants and classification rules"
+      ],
+      "tests": [
+        "test_audio_device.py - Unit tests for classification logic (7 tests passed)"
+      ]
+    }
+  ]
+}
